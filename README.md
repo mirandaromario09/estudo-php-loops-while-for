@@ -15,4 +15,4 @@ Estudo completo sobre estruturas de repetição em PHP, abordando while e for co
 
 ---
 
-[Ver online](https://mirandaromario09.github.io/2-)
+[Ver online](https://mirandaromario09.github.io/estudo-php-loops-while-for)
